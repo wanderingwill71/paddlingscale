@@ -1,9 +1,9 @@
 import streamlit as st
 
 # Configure the web page look
-st.set_page_config(page_title="OC-1 300m Predictor", page_icon="🛶", layout="centered")
+st.set_page_config(page_title="OC-1 330m Predictor", page_icon="🛶", layout="centered")
 
-st.title("🛶 OC-1 300m Time Trial Predictor")
+st.title("🛶 OC-1 330m Time Trial Predictor")
 st.write("High-Performance Canadian Paddling Analytics Engine")
 st.markdown("---")
 
@@ -28,7 +28,7 @@ with col5:
     perg_4min = st.number_input("4-Minute PERG Distance (meters)", min_value=400, max_value=1300, value=980)
 
 # The Predictive Analytics Button
-if st.button("🚀 Calculate Estimated 300m Time", type="primary"):
+if st.button("🚀 Calculate Estimated 330m Time", type="primary"):
     
     # 🧠 COACH'S ENGINE: Baseline calculations & power-to-weight transformations
     strength_to_weight = (bench_press + bench_row) / weight
@@ -58,5 +58,5 @@ if st.button("🚀 Calculate Estimated 300m Time", type="primary"):
     # Output the calculations cleanly onto the screen
     st.markdown("---")
     st.subheader("🎯 Predicted Performance Results")
-    st.metric(label="Estimated 300m Time", value=f"{minutes:02d}:{seconds:05.2f}")
+    st.metric(label="Estimated 330m Time", value=f"{minutes:02d}:{seconds:05.2f}")
     st.info(f"**Paddler Analytics Summary:** Strength-to-Weight Factor is **{strength_to_weight:.2f}**, and the calculated Anaerobic Decay Rate is **{decay_rate:.2%}**.")
